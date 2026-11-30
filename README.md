@@ -47,7 +47,7 @@ Outputs are written to `outputs/{tables,figures,artifacts}/` (gitignored; regene
 ## Quickstart
 
 ```bash
-git clone https://github.com/<your-account>/lung_cancer_ml_benchmark.git
+git clone https://github.com/squaresoft2015/lung_cancer_ml_benchmark.git
 cd lung_cancer_ml_benchmark
 
 python3.11 -m venv .venv
