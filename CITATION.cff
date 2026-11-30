@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Companion code for: Comparison of Machine Learning Models for Lung Cancer Risk Prediction and SHAP-Based Interpretability Analysis"
+authors:
+  - family-names: Zhang
+    given-names: Ge
+version: 1.0.0
+date-released: "2026-11-30"
+license: MIT
+repository-code: "https://github.com/<your-account>/lung_cancer_ml_benchmark"
+keywords:
+  - lung cancer
+  - risk prediction
+  - machine learning benchmark
+  - SHAP
+  - interpretability
+  - reproducibility
+abstract: >-
+  Leakage-free benchmarking pipeline comparing six machine learning
+  classifiers on a synthetic lung cancer risk dataset, with SHAP-based
+  interpretability analysis, bootstrap confidence intervals, and paired
+  statistical tests. Companion code for the manuscript of the same title.
